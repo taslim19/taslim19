@@ -19,7 +19,7 @@
   &nbsp;&middot;&nbsp;
   <a href="https://t.me/lungiiman"><strong>Telegram: @lungiiman</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://SyncTuneBot.t.me"><strong>SyncTuneBot</strong></a>
+  <a href="https://sylphiramusicbot.t.me"><strong>sylphiramusicbot</strong></a>
 </p>
 
 <br />

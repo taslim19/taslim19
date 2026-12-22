@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 220" width="590" height="220" role="img" aria-labelledby="card-telegram-web-player-dark-title card-telegram-web-player-dark-desc">
+  <title id="card-telegram-web-player-dark-title">telegram-web-player — TRACK 01 · GO</title>
+  <desc id="card-telegram-web-player-dark-desc">Telegram web music player with real-time synchronized playback, WebRTC voice chat, playlists &amp; recommendations.</desc>
+  <defs>
+    <pattern id="card-telegram-web-player-dark-grain" width="18" height="18" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="0.7" fill="#5E4A3D" opacity="0.22"/>
+    <circle cx="11" cy="10" r="0.55" fill="#5E4A3D" opacity="0.22"/>
+  </pattern>
+  </defs>
+
+  <rect width="590" height="220" rx="14" fill="#201916" stroke="#3D312A" stroke-width="1.5"/>
+  <rect width="590" height="220" rx="14" fill="url(#card-telegram-web-player-dark-grain)"/>
+  <!-- Coral left track marker -->
+  <rect x="0" y="20" width="5" height="180" rx="2.5" fill="#EE683B"/>
+
+  <!-- Track header -->
+  <text x="32" y="38" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2" fill="#EE683B">TRACK 01 · GO</text>
+  <text x="558" y="38" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#8F7D70">DEC 2026</text>
+  <line x1="32" y1="50" x2="558" y2="50" stroke="#3D312A" stroke-width="1"/>
+
+  <!-- Title & verified description -->
+  <text x="32" y="88" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="-0.4" fill="#F5ECE1">telegram-web-player</text>
+  <text x="32" y="118" font-family="system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#BBA89B">Telegram web music player with real-time synchronized</text>
+  <text x="32" y="140" font-family="system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#BBA89B">playback, WebRTC voice chat, playlists &amp; recommendations.</text>
+
+  <!-- Right-side bespoke artwork motif -->
+  
+      <g transform="translate(476, 86)" opacity="0.95">
+        <circle cx="38" cy="30" r="34" fill="none" stroke="#59473C" stroke-width="1.2"/>
+        <circle cx="38" cy="30" r="24" fill="none" stroke="#3D312A" stroke-width="1.2" stroke-dasharray="3 4"/>
+        <rect x="16" y="24" width="6" height="14" rx="2" fill="#EE683B" opacity="0.65"/>
+        <rect x="26" y="14" width="6" height="34" rx="2" fill="#EE683B"/>
+        <rect x="36" y="20" width="6" height="22" rx="2" fill="#F68458"/>
+        <rect x="46" y="10" width="6" height="42" rx="2" fill="#EE683B"/>
+        <rect x="56" y="22" width="6" height="18" rx="2" fill="#9F3718" opacity="0.75"/>
+      </g>
+
+  <!-- Tag chips & arrow -->
+  <rect x="32" y="168" width="54" height="24" rx="5" fill="#2C221D" stroke="#3D312A" stroke-width="1"/><text x="59" y="184" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#E8DBD0">GO</text><rect x="94" y="168" width="64.8" height="24" rx="5" fill="#2C221D" stroke="#3D312A" stroke-width="1"/><text x="126.4" y="184" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#E8DBD0">WEBRTC</text><rect x="166.8" y="168" width="57" height="24" rx="5" fill="#2C221D" stroke="#3D312A" stroke-width="1"/><text x="195.3" y="184" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#E8DBD0">MUSIC</text>
+  <text x="558" y="185" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#EE683B">OPEN &#8594;</text>
+</svg>

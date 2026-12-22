@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="1200" height="54" role="img" aria-labelledby="hdr-02-dark-title">
+  <title id="hdr-02-dark-title">02 — On the Dial</title>
+  <line x1="0" y1="27" x2="1200" y2="27" stroke="#3D312A" stroke-width="1"/>
+  <rect x="0" y="10" width="320" height="34" rx="6" fill="#16110F"/>
+  <circle cx="12" cy="27" r="4" fill="#EE683B"/>
+  <text x="26" y="31" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2" fill="#EE683B">02</text>
+  <text x="74" y="32" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="22" font-weight="700" fill="#F5ECE1">On the Dial</text>
+  <rect x="960" y="13" width="240" height="28" rx="4" fill="#16110F"/>
+  <text x="1196" y="31" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#8F7D70">SELECTED ORIGINAL REPOS</text>
+</svg>
